@@ -290,7 +290,7 @@
       { id: 3,  q: "QUI VA FUNDAR ROMA SEGONS LA LLEGENDA?",
         opts: { A:"JULI CÈSAR", B:"RÒMUL", C:"REM" }, correct: "B"
       },
-      { id: 4,  q: "QUÈ ERA EL FORUM DE LA CIUTAT ROMANA?",
+      { id: 4,  q: "QUÈ ERA EL FÒRUM DE LA CIUTAT ROMANA?",
         opts: { A:"UN TEMPLE", B:"UNA CASA", C:"LA PLAÇA PRINCIPAL DE LA CIUTAT" }, correct: "C"
       },
       { id: 5,  q: "QUIN MAR ERA MOLT IMPORTANT PELS ROMANS?",
@@ -735,13 +735,13 @@ function getCatalanVoice(){
 
           const chosenRow = document.createElement("div");
           chosenRow.className = "tag chosen";
-          const chosenSpeech = `TU RESPUESTA. ${chosenText}`;
-          chosenRow.textContent = `TU RESPUESTA: ${chosenText}`;
+          const chosenSpeech = `LA TEVA RESPOSTA. ${chosenText}`;
+          chosenRow.textContent = `LA TEVA RESPOSTA: ${chosenText}`;
 
           const correctRow = document.createElement("div");
           correctRow.className = "tag correct";
-          const correctSpeech = `RESPUESTA CORRECTA. ${correctText}`;
-          correctRow.textContent = `RESPUESTA CORRECTA: ${correctText}`;
+          const correctSpeech = `RESPOSTA CORRECTA. ${correctText}`;
+          correctRow.textContent = `RESPOSTA CORRECTA: ${correctText}`;
 
           function makeReadBtns(targetEl, speechText){
             const wrap = document.createElement("div");
@@ -803,7 +803,7 @@ function getCatalanVoice(){
       const titleEl = document.getElementById("titleText");
       const titlePlay = document.getElementById("titlePlay");
       const titleTurtle = document.getElementById("titleTurtle");
-      const raw = "EXAMEN DE LA ANTIGUA GRECIA Y LAS OLIMPIADAS";
+      const raw = "EXÀMEN DE L'ANTIGA ROMA";
 
       titlePlay.addEventListener("click", () => speakFromButton(titleEl, raw, false, titleTurtle));
       titleTurtle.addEventListener("click", () => speakFromButton(titleEl, raw, true, titleTurtle));
